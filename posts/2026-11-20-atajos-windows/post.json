@@ -27,9 +27,40 @@
   "fuentes": [
     "https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-21T06:00-05:00",
   "creado": "2026-11-20T07:26:56-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236031378290861",
+      "url": "https://www.facebook.com/287001047834288_122236031378290861",
+      "fecha": "2026-12-01T08:06:27-05:00"
+    },
+    "instagram": {
+      "id": "18112154393195506",
+      "url": "https://www.instagram.com/p/DgaDIGmDkmH/",
+      "fecha": "2026-12-01T08:07:07-05:00"
+    },
+    "facebook_historia": {
+      "id": "1595374652606761",
+      "url": null,
+      "fecha": "2026-12-01T08:07:12-05:00"
+    },
+    "instagram_historia": {
+      "id": "17996582361076311",
+      "url": null,
+      "fecha": "2026-12-01T08:07:20-05:00"
+    },
+    "facebook_reel": {
+      "id": "1163288442864539",
+      "url": "https://www.facebook.com/reel/1163288442864539",
+      "fecha": "2026-12-01T08:07:28-05:00"
+    },
+    "instagram_reel": {
+      "id": "18033509765693069",
+      "url": "https://www.instagram.com/reel/DgaDP5Iwya1/",
+      "fecha": "2026-12-01T08:08:26-05:00"
+    }
+  }
 }

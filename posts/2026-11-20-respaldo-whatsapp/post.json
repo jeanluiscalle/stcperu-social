@@ -27,9 +27,40 @@
   "fuentes": [
     "https://whatsapp.com/faq/en/android/28000019"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-23T06:00-05:00",
   "creado": "2026-11-20T07:28:31-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236036652290861",
+      "url": "https://www.facebook.com/287001047834288_122236036652290861",
+      "fecha": "2026-12-01T08:15:08-05:00"
+    },
+    "instagram": {
+      "id": "18114302066631168",
+      "url": "https://www.instagram.com/p/DgaEHT4jUpQ/",
+      "fecha": "2026-12-01T08:15:42-05:00"
+    },
+    "facebook_historia": {
+      "id": "906517632553695",
+      "url": null,
+      "fecha": "2026-12-01T08:15:47-05:00"
+    },
+    "instagram_historia": {
+      "id": "17944593927388091",
+      "url": null,
+      "fecha": "2026-12-01T08:15:56-05:00"
+    },
+    "facebook_reel": {
+      "id": "1558265996353944",
+      "url": "https://www.facebook.com/reel/1558265996353944",
+      "fecha": "2026-12-01T08:16:02-05:00"
+    },
+    "instagram_reel": {
+      "id": "17938091442143317",
+      "url": "https://www.instagram.com/reel/DgaELjIu8qq/",
+      "fecha": "2026-12-01T08:16:31-05:00"
+    }
+  }
 }

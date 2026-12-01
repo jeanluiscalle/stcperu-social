@@ -15,9 +15,20 @@
   },
   "origen": "TikTok 7559235037640690955",
   "alcance": "local",
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-21T12:30-05:00",
   "creado": "2026-11-19T18:57:38-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook_reel": {
+      "id": "1127771256688984",
+      "url": "https://www.facebook.com/reel/1127771256688984",
+      "fecha": "2026-12-01T08:10:35-05:00"
+    },
+    "instagram_reel": {
+      "id": "17902114044398404",
+      "url": "https://www.instagram.com/reel/DgaDjr2hmtd/",
+      "fecha": "2026-12-01T08:11:27-05:00"
+    }
+  }
 }

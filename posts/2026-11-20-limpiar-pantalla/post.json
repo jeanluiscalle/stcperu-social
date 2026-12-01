@@ -28,9 +28,40 @@
     "https://www.hp.com/us-en/tech-takes/laptops/glossary/cleaning-care.html",
     "https://www.support.hp.com/us-en/document/ish_4507286-4416682-16"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-26T06:00-05:00",
   "creado": "2026-11-20T07:31:01-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236043462290861",
+      "url": "https://www.facebook.com/287001047834288_122236043462290861",
+      "fecha": "2026-12-01T08:26:55-05:00"
+    },
+    "instagram": {
+      "id": "18025043597937044",
+      "url": "https://www.instagram.com/p/DgaFdrkjRb6/",
+      "fecha": "2026-12-01T08:27:31-05:00"
+    },
+    "facebook_historia": {
+      "id": "1534847808473852",
+      "url": null,
+      "fecha": "2026-12-01T08:27:36-05:00"
+    },
+    "instagram_historia": {
+      "id": "17945982402382824",
+      "url": null,
+      "fecha": "2026-12-01T08:27:49-05:00"
+    },
+    "facebook_reel": {
+      "id": "4697637350464889",
+      "url": "https://www.facebook.com/reel/4697637350464889",
+      "fecha": "2026-12-01T08:27:56-05:00"
+    },
+    "instagram_reel": {
+      "id": "18109239002367074",
+      "url": "https://www.instagram.com/reel/DgaFjFQC0Yd/",
+      "fecha": "2026-12-01T08:28:39-05:00"
+    }
+  }
 }

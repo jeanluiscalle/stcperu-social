@@ -28,9 +28,40 @@
     "https://cisa.gov/news-events/alerts/2019/12/31/secure-new-internet-connected-devices",
     "https://www.ncsc.gov.uk/pdfs/guidance/smart-security-cameras-using-them-safely-in-your-home.pdf"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-26T19:00-05:00",
   "creado": "2026-11-19T18:19:19-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236044752290861",
+      "url": "https://www.facebook.com/287001047834288_122236044752290861",
+      "fecha": "2026-12-01T08:28:50-05:00"
+    },
+    "instagram": {
+      "id": "17983869747141268",
+      "url": "https://www.instagram.com/p/DgaFrpUG3gJ/",
+      "fecha": "2026-12-01T08:29:27-05:00"
+    },
+    "facebook_historia": {
+      "id": "981476788051299",
+      "url": null,
+      "fecha": "2026-12-01T08:29:31-05:00"
+    },
+    "instagram_historia": {
+      "id": "18081289679446846",
+      "url": null,
+      "fecha": "2026-12-01T08:29:43-05:00"
+    },
+    "facebook_reel": {
+      "id": "1690095102655593",
+      "url": "https://www.facebook.com/reel/1690095102655593",
+      "fecha": "2026-12-01T08:29:51-05:00"
+    },
+    "instagram_reel": {
+      "id": "18153578407562877",
+      "url": "https://www.instagram.com/reel/DgaFwsvtiDa/",
+      "fecha": "2026-12-01T08:30:21-05:00"
+    }
+  }
 }

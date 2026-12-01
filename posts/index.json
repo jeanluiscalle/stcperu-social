@@ -39,10 +39,41 @@
     ],
     "historia": "posts/2026-11-19-laptop-nueva-lenta/historia.jpg",
     "reel": "posts/2026-11-19-laptop-nueva-lenta/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-20T19:00-05:00",
     "creado": "2026-11-19T17:26:44-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236030256290861",
+        "url": "https://www.facebook.com/287001047834288_122236030256290861",
+        "fecha": "2026-12-01T08:04:31-05:00"
+      },
+      "instagram": {
+        "id": "17954396208055965",
+        "url": "https://www.instagram.com/p/DgaC5uNDTrd/",
+        "fecha": "2026-12-01T08:05:09-05:00"
+      },
+      "facebook_historia": {
+        "id": "1611718304041067",
+        "url": null,
+        "fecha": "2026-12-01T08:05:14-05:00"
+      },
+      "instagram_historia": {
+        "id": "18132398236851558",
+        "url": null,
+        "fecha": "2026-12-01T08:05:28-05:00"
+      },
+      "facebook_reel": {
+        "id": "4735251870085462",
+        "url": "https://www.facebook.com/reel/4735251870085462",
+        "fecha": "2026-12-01T08:05:37-05:00"
+      },
+      "instagram_reel": {
+        "id": "18048540176830732",
+        "url": "https://www.instagram.com/reel/DgaC_c9T4Fk/",
+        "fecha": "2026-12-01T08:06:15-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-pc-armada-checklist",
@@ -59,10 +90,41 @@
     ],
     "historia": "posts/2026-11-19-pc-armada-checklist/historia.jpg",
     "reel": "posts/2026-11-19-pc-armada-checklist/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-21T10:00-05:00",
     "creado": "2026-11-19T17:28:34-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236032500290861",
+        "url": "https://www.facebook.com/287001047834288_122236032500290861",
+        "fecha": "2026-12-01T08:08:35-05:00"
+      },
+      "instagram": {
+        "id": "17938410588419276",
+        "url": "https://www.instagram.com/p/DgaDW8hm0e-/",
+        "fecha": "2026-12-01T08:09:08-05:00"
+      },
+      "facebook_historia": {
+        "id": "1150185061271132",
+        "url": null,
+        "fecha": "2026-12-01T08:09:13-05:00"
+      },
+      "instagram_historia": {
+        "id": "18401912665202156",
+        "url": null,
+        "fecha": "2026-12-01T08:09:23-05:00"
+      },
+      "facebook_reel": {
+        "id": "2702764350143621",
+        "url": "https://www.facebook.com/reel/2702764350143621",
+        "fecha": "2026-12-01T08:09:31-05:00"
+      },
+      "instagram_reel": {
+        "id": "17970290520237969",
+        "url": "https://www.instagram.com/reel/DgaDd4ESsBm/",
+        "fecha": "2026-12-01T08:10:24-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-stc-1600-atenciones",
@@ -79,10 +141,41 @@
     ],
     "historia": "posts/2026-11-19-stc-1600-atenciones/historia.jpg",
     "reel": "posts/2026-11-19-stc-1600-atenciones/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-22T10:00-05:00",
     "creado": "2026-11-19T17:29:06-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236035152290861",
+        "url": "https://www.facebook.com/287001047834288_122236035152290861",
+        "fecha": "2026-12-01T08:13:32-05:00"
+      },
+      "instagram": {
+        "id": "18033358367870212",
+        "url": "https://www.instagram.com/p/DgaD7efG_mW/",
+        "fecha": "2026-12-01T08:14:05-05:00"
+      },
+      "facebook_historia": {
+        "id": "1831658451316302",
+        "url": null,
+        "fecha": "2026-12-01T08:14:09-05:00"
+      },
+      "instagram_historia": {
+        "id": "18121084054997756",
+        "url": null,
+        "fecha": "2026-12-01T08:14:16-05:00"
+      },
+      "facebook_reel": {
+        "id": "1864151217967039",
+        "url": "https://www.facebook.com/reel/1864151217967039",
+        "fecha": "2026-12-01T08:14:23-05:00"
+      },
+      "instagram_reel": {
+        "id": "17948468970365395",
+        "url": "https://www.instagram.com/reel/DgaD_UzuzSL/",
+        "fecha": "2026-12-01T08:14:58-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-laptop-polvo-dentro",
@@ -99,10 +192,41 @@
     ],
     "historia": "posts/2026-11-19-laptop-polvo-dentro/historia.jpg",
     "reel": "posts/2026-11-19-laptop-polvo-dentro/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-23T19:00-05:00",
     "creado": "2026-11-19T17:29:42-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236037936290861",
+        "url": "https://www.facebook.com/287001047834288_122236037936290861",
+        "fecha": "2026-12-01T08:17:22-05:00"
+      },
+      "instagram": {
+        "id": "18002244212822614",
+        "url": "https://www.instagram.com/p/DgaEYAXjnbi/",
+        "fecha": "2026-12-01T08:18:03-05:00"
+      },
+      "facebook_historia": {
+        "id": "1705292641302776",
+        "url": null,
+        "fecha": "2026-12-01T08:18:08-05:00"
+      },
+      "instagram_historia": {
+        "id": "18116813272868986",
+        "url": null,
+        "fecha": "2026-12-01T08:18:25-05:00"
+      },
+      "facebook_reel": {
+        "id": "1164730892948255",
+        "url": "https://www.facebook.com/reel/1164730892948255",
+        "fecha": "2026-12-01T08:18:33-05:00"
+      },
+      "instagram_reel": {
+        "id": "18251369548311089",
+        "url": "https://www.instagram.com/reel/DgaEeEfBzCQ/",
+        "fecha": "2026-12-01T08:19:09-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-respaldo-3-2-1",
@@ -119,10 +243,41 @@
     ],
     "historia": "posts/2026-11-19-respaldo-3-2-1/historia.jpg",
     "reel": "posts/2026-11-19-respaldo-3-2-1/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-24T19:00-05:00",
     "creado": "2026-11-19T17:30:15-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236040192290861",
+        "url": "https://www.facebook.com/287001047834288_122236040192290861",
+        "fecha": "2026-12-01T08:20:51-05:00"
+      },
+      "instagram": {
+        "id": "18121614874799416",
+        "url": "https://www.instagram.com/p/DgaEw2IG9VE/",
+        "fecha": "2026-12-01T08:21:23-05:00"
+      },
+      "facebook_historia": {
+        "id": "1741019474363311",
+        "url": null,
+        "fecha": "2026-12-01T08:21:27-05:00"
+      },
+      "instagram_historia": {
+        "id": "17957522016291890",
+        "url": null,
+        "fecha": "2026-12-01T08:21:41-05:00"
+      },
+      "facebook_reel": {
+        "id": "40612518808363950",
+        "url": "https://www.facebook.com/reel/40612518808363950",
+        "fecha": "2026-12-01T08:21:48-05:00"
+      },
+      "instagram_reel": {
+        "id": "17880360252634662",
+        "url": "https://www.instagram.com/reel/DgaE18iNU_x/",
+        "fecha": "2026-12-01T08:22:20-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-impresora-cada-cuanto",
@@ -190,10 +345,41 @@
     ],
     "historia": "posts/2026-11-19-windows-10-sin-soporte/historia.jpg",
     "reel": "posts/2026-11-19-windows-10-sin-soporte/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-25T19:00-05:00",
     "creado": "2026-11-19T18:18:31-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236042400290861",
+        "url": "https://www.facebook.com/287001047834288_122236042400290861",
+        "fecha": "2026-12-01T08:25:03-05:00"
+      },
+      "instagram": {
+        "id": "18120588413519539",
+        "url": "https://www.instagram.com/p/DgaFQGdDb1d/",
+        "fecha": "2026-12-01T08:25:35-05:00"
+      },
+      "facebook_historia": {
+        "id": "1709376734183089",
+        "url": null,
+        "fecha": "2026-12-01T08:25:41-05:00"
+      },
+      "instagram_historia": {
+        "id": "17891622015625375",
+        "url": null,
+        "fecha": "2026-12-01T08:25:55-05:00"
+      },
+      "facebook_reel": {
+        "id": "1449339964032576",
+        "url": "https://www.facebook.com/reel/1449339964032576",
+        "fecha": "2026-12-01T08:26:04-05:00"
+      },
+      "instagram_reel": {
+        "id": "18030270563704866",
+        "url": "https://www.instagram.com/reel/DgaFVOiCc_A/",
+        "fecha": "2026-12-01T08:26:44-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-camaras-hackeadas",
@@ -210,10 +396,41 @@
     ],
     "historia": "posts/2026-11-19-camaras-hackeadas/historia.jpg",
     "reel": "posts/2026-11-19-camaras-hackeadas/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-26T19:00-05:00",
     "creado": "2026-11-19T18:19:19-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236044752290861",
+        "url": "https://www.facebook.com/287001047834288_122236044752290861",
+        "fecha": "2026-12-01T08:28:50-05:00"
+      },
+      "instagram": {
+        "id": "17983869747141268",
+        "url": "https://www.instagram.com/p/DgaFrpUG3gJ/",
+        "fecha": "2026-12-01T08:29:27-05:00"
+      },
+      "facebook_historia": {
+        "id": "981476788051299",
+        "url": null,
+        "fecha": "2026-12-01T08:29:31-05:00"
+      },
+      "instagram_historia": {
+        "id": "18081289679446846",
+        "url": null,
+        "fecha": "2026-12-01T08:29:43-05:00"
+      },
+      "facebook_reel": {
+        "id": "1690095102655593",
+        "url": "https://www.facebook.com/reel/1690095102655593",
+        "fecha": "2026-12-01T08:29:51-05:00"
+      },
+      "instagram_reel": {
+        "id": "18153578407562877",
+        "url": "https://www.instagram.com/reel/DgaFwsvtiDa/",
+        "fecha": "2026-12-01T08:30:21-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-estafas-mensajes",
@@ -233,7 +450,33 @@
     "estado": "aprobado",
     "programado": "2026-11-27T19:00-05:00",
     "creado": "2026-11-19T18:20:09-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236046162290861",
+        "url": "https://www.facebook.com/287001047834288_122236046162290861",
+        "fecha": "2026-12-01T08:31:20-05:00"
+      },
+      "instagram": {
+        "id": "17956455954298625",
+        "url": "https://www.instagram.com/p/DgaF98vDXAP/",
+        "fecha": "2026-12-01T08:31:56-05:00"
+      },
+      "facebook_historia": {
+        "id": "1592373975980980",
+        "url": null,
+        "fecha": "2026-12-01T08:32:01-05:00"
+      },
+      "instagram_historia": {
+        "id": "18491786254115713",
+        "url": null,
+        "fecha": "2026-12-01T08:32:19-05:00"
+      },
+      "facebook_reel": {
+        "id": "1181342131213428",
+        "url": "https://www.facebook.com/reel/1181342131213428",
+        "fecha": "2026-12-01T08:32:26-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-perfil-google-negocio",
@@ -253,7 +496,18 @@
     "estado": "aprobado",
     "programado": "2026-11-28T10:00-05:00",
     "creado": "2026-11-19T18:20:58-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236047104290861",
+        "url": "https://www.facebook.com/287001047834288_122236047104290861",
+        "fecha": "2026-12-01T08:32:44-05:00"
+      },
+      "facebook_reel": {
+        "id": "1468375311360729",
+        "url": "https://www.facebook.com/reel/1468375311360729",
+        "fecha": "2026-12-01T08:33:20-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-antes-de-reparar",
@@ -273,7 +527,18 @@
     "estado": "aprobado",
     "programado": "2026-11-29T10:00-05:00",
     "creado": "2026-11-19T18:21:56-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236048028290861",
+        "url": "https://www.facebook.com/287001047834288_122236048028290861",
+        "fecha": "2026-12-01T08:33:31-05:00"
+      },
+      "facebook_reel": {
+        "id": "1468962561396512",
+        "url": "https://www.facebook.com/reel/1468962561396512",
+        "fecha": "2026-12-01T08:34:03-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-facturacion-sunat",
@@ -293,7 +558,18 @@
     "estado": "aprobado",
     "programado": "2026-11-30T19:00-05:00",
     "creado": "2026-11-19T18:22:44-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236049132290861",
+        "url": "https://www.facebook.com/287001047834288_122236049132290861",
+        "fecha": "2026-12-01T08:34:24-05:00"
+      },
+      "facebook_reel": {
+        "id": "1877620033374611",
+        "url": "https://www.facebook.com/reel/1877620033374611",
+        "fecha": "2026-12-01T08:35:01-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-contrasenas-seguras",
@@ -326,10 +602,21 @@
     "historia": null,
     "reel": "posts/2026-11-19-video-nueva-o-repotencio/reel.mp4",
     "portada": "posts/2026-11-19-video-nueva-o-repotencio/portada.jpg",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-21T12:30-05:00",
     "creado": "2026-11-19T18:57:38-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook_reel": {
+        "id": "1127771256688984",
+        "url": "https://www.facebook.com/reel/1127771256688984",
+        "fecha": "2026-12-01T08:10:35-05:00"
+      },
+      "instagram_reel": {
+        "id": "17902114044398404",
+        "url": "https://www.instagram.com/reel/DgaDjr2hmtd/",
+        "fecha": "2026-12-01T08:11:27-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-video-ocurrencias-del-tecnico",
@@ -342,10 +629,21 @@
     "historia": null,
     "reel": "posts/2026-11-19-video-ocurrencias-del-tecnico/reel.mp4",
     "portada": "posts/2026-11-19-video-ocurrencias-del-tecnico/portada.jpg",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-23T12:30-05:00",
     "creado": "2026-11-19T18:58:00-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook_reel": {
+        "id": "1091524697270133",
+        "url": "https://www.facebook.com/reel/1091524697270133",
+        "fecha": "2026-12-01T08:16:39-05:00"
+      },
+      "instagram_reel": {
+        "id": "18165326884504228",
+        "url": "https://www.instagram.com/reel/DgaEQAws85_/",
+        "fecha": "2026-12-01T08:17:11-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-video-antivirus-eset-original",
@@ -358,10 +656,21 @@
     "historia": null,
     "reel": "posts/2026-11-19-video-antivirus-eset-original/reel.mp4",
     "portada": "posts/2026-11-19-video-antivirus-eset-original/portada.jpg",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-25T12:30-05:00",
     "creado": "2026-11-19T18:58:20-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook_reel": {
+        "id": "1124245587069567",
+        "url": "https://www.facebook.com/reel/1124245587069567",
+        "fecha": "2026-12-01T08:23:59-05:00"
+      },
+      "instagram_reel": {
+        "id": "18109251089457479",
+        "url": "https://www.instagram.com/reel/DgaFGARI6pu/",
+        "fecha": "2026-12-01T08:24:51-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-video-la-de-ventas-y-el-tecnico",
@@ -374,10 +683,21 @@
     "historia": null,
     "reel": "posts/2026-11-19-video-la-de-ventas-y-el-tecnico/reel.mp4",
     "portada": "posts/2026-11-19-video-la-de-ventas-y-el-tecnico/portada.jpg",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-27T12:30-05:00",
     "creado": "2026-11-19T18:58:28-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook_reel": {
+        "id": "4222261221398741",
+        "url": "https://www.facebook.com/reel/4222261221398741",
+        "fecha": "2026-12-01T08:30:30-05:00"
+      },
+      "instagram_reel": {
+        "id": "18110151860198272",
+        "url": "https://www.instagram.com/reel/DgaF1gGM3wX/",
+        "fecha": "2026-12-01T08:31:08-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-video-arreglamos-tu-impresora",
@@ -393,7 +713,13 @@
     "estado": "aprobado",
     "programado": "2026-11-29T12:30-05:00",
     "creado": "2026-11-19T18:58:39-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook_reel": {
+        "id": "2579840205845691",
+        "url": "https://www.facebook.com/reel/2579840205845691",
+        "fecha": "2026-12-01T08:34:11-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-video-tecnico-tutorial-youtube",
@@ -541,10 +867,41 @@
     ],
     "historia": "posts/2026-11-20-atajos-windows/historia.jpg",
     "reel": "posts/2026-11-20-atajos-windows/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-21T06:00-05:00",
     "creado": "2026-11-20T07:26:56-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236031378290861",
+        "url": "https://www.facebook.com/287001047834288_122236031378290861",
+        "fecha": "2026-12-01T08:06:27-05:00"
+      },
+      "instagram": {
+        "id": "18112154393195506",
+        "url": "https://www.instagram.com/p/DgaDIGmDkmH/",
+        "fecha": "2026-12-01T08:07:07-05:00"
+      },
+      "facebook_historia": {
+        "id": "1595374652606761",
+        "url": null,
+        "fecha": "2026-12-01T08:07:12-05:00"
+      },
+      "instagram_historia": {
+        "id": "17996582361076311",
+        "url": null,
+        "fecha": "2026-12-01T08:07:20-05:00"
+      },
+      "facebook_reel": {
+        "id": "1163288442864539",
+        "url": "https://www.facebook.com/reel/1163288442864539",
+        "fecha": "2026-12-01T08:07:28-05:00"
+      },
+      "instagram_reel": {
+        "id": "18033509765693069",
+        "url": "https://www.instagram.com/reel/DgaDP5Iwya1/",
+        "fecha": "2026-12-01T08:08:26-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-20-bateria-laptop",
@@ -561,10 +918,41 @@
     ],
     "historia": "posts/2026-11-20-bateria-laptop/historia.jpg",
     "reel": "posts/2026-11-20-bateria-laptop/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-22T06:00-05:00",
     "creado": "2026-11-20T07:27:42-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236033976290861",
+        "url": "https://www.facebook.com/287001047834288_122236033976290861",
+        "fecha": "2026-12-01T08:11:39-05:00"
+      },
+      "instagram": {
+        "id": "18140619439648819",
+        "url": "https://www.instagram.com/p/DgaDuMPjiLH/",
+        "fecha": "2026-12-01T08:12:19-05:00"
+      },
+      "facebook_historia": {
+        "id": "1863598804987498",
+        "url": null,
+        "fecha": "2026-12-01T08:12:25-05:00"
+      },
+      "instagram_historia": {
+        "id": "18020380781747726",
+        "url": null,
+        "fecha": "2026-12-01T08:12:40-05:00"
+      },
+      "facebook_reel": {
+        "id": "1679725443814309",
+        "url": "https://www.facebook.com/reel/1679725443814309",
+        "fecha": "2026-12-01T08:12:48-05:00"
+      },
+      "instagram_reel": {
+        "id": "18081081752453649",
+        "url": "https://www.instagram.com/reel/DgaDzz3SRGi/",
+        "fecha": "2026-12-01T08:13:21-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-20-respaldo-whatsapp",
@@ -581,10 +969,41 @@
     ],
     "historia": "posts/2026-11-20-respaldo-whatsapp/historia.jpg",
     "reel": "posts/2026-11-20-respaldo-whatsapp/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-23T06:00-05:00",
     "creado": "2026-11-20T07:28:31-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236036652290861",
+        "url": "https://www.facebook.com/287001047834288_122236036652290861",
+        "fecha": "2026-12-01T08:15:08-05:00"
+      },
+      "instagram": {
+        "id": "18114302066631168",
+        "url": "https://www.instagram.com/p/DgaEHT4jUpQ/",
+        "fecha": "2026-12-01T08:15:42-05:00"
+      },
+      "facebook_historia": {
+        "id": "906517632553695",
+        "url": null,
+        "fecha": "2026-12-01T08:15:47-05:00"
+      },
+      "instagram_historia": {
+        "id": "17944593927388091",
+        "url": null,
+        "fecha": "2026-12-01T08:15:56-05:00"
+      },
+      "facebook_reel": {
+        "id": "1558265996353944",
+        "url": "https://www.facebook.com/reel/1558265996353944",
+        "fecha": "2026-12-01T08:16:02-05:00"
+      },
+      "instagram_reel": {
+        "id": "17938091442143317",
+        "url": "https://www.instagram.com/reel/DgaELjIu8qq/",
+        "fecha": "2026-12-01T08:16:31-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-20-wifi-publico",
@@ -601,10 +1020,41 @@
     ],
     "historia": "posts/2026-11-20-wifi-publico/historia.jpg",
     "reel": "posts/2026-11-20-wifi-publico/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-24T06:00-05:00",
     "creado": "2026-11-20T07:29:24-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236038998290861",
+        "url": "https://www.facebook.com/287001047834288_122236038998290861",
+        "fecha": "2026-12-01T08:19:18-05:00"
+      },
+      "instagram": {
+        "id": "17986840784902608",
+        "url": "https://www.instagram.com/p/DgaEl1fmnoS/",
+        "fecha": "2026-12-01T08:19:48-05:00"
+      },
+      "facebook_historia": {
+        "id": "1722561229483497",
+        "url": null,
+        "fecha": "2026-12-01T08:19:53-05:00"
+      },
+      "instagram_historia": {
+        "id": "18096571466692524",
+        "url": null,
+        "fecha": "2026-12-01T08:20:00-05:00"
+      },
+      "facebook_reel": {
+        "id": "1650636696469248",
+        "url": "https://www.facebook.com/reel/1650636696469248",
+        "fecha": "2026-12-01T08:20:07-05:00"
+      },
+      "instagram_reel": {
+        "id": "18133419490868015",
+        "url": "https://www.instagram.com/reel/DgaEpyjiQ5c/",
+        "fecha": "2026-12-01T08:20:42-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-20-sunat-mensajes-falsos",
@@ -621,10 +1071,41 @@
     ],
     "historia": "posts/2026-11-20-sunat-mensajes-falsos/historia.jpg",
     "reel": "posts/2026-11-20-sunat-mensajes-falsos/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-25T06:00-05:00",
     "creado": "2026-11-20T07:30:13-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236041236290861",
+        "url": "https://www.facebook.com/287001047834288_122236041236290861",
+        "fecha": "2026-12-01T08:22:31-05:00"
+      },
+      "instagram": {
+        "id": "18085211936775850",
+        "url": "https://www.instagram.com/p/DgaE9DjjDM4/",
+        "fecha": "2026-12-01T08:22:59-05:00"
+      },
+      "facebook_historia": {
+        "id": "1138849705706512",
+        "url": null,
+        "fecha": "2026-12-01T08:23:03-05:00"
+      },
+      "instagram_historia": {
+        "id": "18101564615238958",
+        "url": null,
+        "fecha": "2026-12-01T08:23:12-05:00"
+      },
+      "facebook_reel": {
+        "id": "2092548501497912",
+        "url": "https://www.facebook.com/reel/2092548501497912",
+        "fecha": "2026-12-01T08:23:19-05:00"
+      },
+      "instagram_reel": {
+        "id": "17894929158685688",
+        "url": "https://www.instagram.com/reel/DgaFA53hr5M/",
+        "fecha": "2026-12-01T08:23:51-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-20-limpiar-pantalla",
@@ -641,9 +1122,40 @@
     ],
     "historia": "posts/2026-11-20-limpiar-pantalla/historia.jpg",
     "reel": "posts/2026-11-20-limpiar-pantalla/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-11-26T06:00-05:00",
     "creado": "2026-11-20T07:31:01-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236043462290861",
+        "url": "https://www.facebook.com/287001047834288_122236043462290861",
+        "fecha": "2026-12-01T08:26:55-05:00"
+      },
+      "instagram": {
+        "id": "18025043597937044",
+        "url": "https://www.instagram.com/p/DgaFdrkjRb6/",
+        "fecha": "2026-12-01T08:27:31-05:00"
+      },
+      "facebook_historia": {
+        "id": "1534847808473852",
+        "url": null,
+        "fecha": "2026-12-01T08:27:36-05:00"
+      },
+      "instagram_historia": {
+        "id": "17945982402382824",
+        "url": null,
+        "fecha": "2026-12-01T08:27:49-05:00"
+      },
+      "facebook_reel": {
+        "id": "4697637350464889",
+        "url": "https://www.facebook.com/reel/4697637350464889",
+        "fecha": "2026-12-01T08:27:56-05:00"
+      },
+      "instagram_reel": {
+        "id": "18109239002367074",
+        "url": "https://www.instagram.com/reel/DgaFjFQC0Yd/",
+        "fecha": "2026-12-01T08:28:39-05:00"
+      }
+    }
   }
 ]

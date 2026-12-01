@@ -27,9 +27,40 @@
   "fuentes": [
     "https://stcperu.com"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-22T10:00-05:00",
   "creado": "2026-11-19T17:29:06-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236035152290861",
+      "url": "https://www.facebook.com/287001047834288_122236035152290861",
+      "fecha": "2026-12-01T08:13:32-05:00"
+    },
+    "instagram": {
+      "id": "18033358367870212",
+      "url": "https://www.instagram.com/p/DgaD7efG_mW/",
+      "fecha": "2026-12-01T08:14:05-05:00"
+    },
+    "facebook_historia": {
+      "id": "1831658451316302",
+      "url": null,
+      "fecha": "2026-12-01T08:14:09-05:00"
+    },
+    "instagram_historia": {
+      "id": "18121084054997756",
+      "url": null,
+      "fecha": "2026-12-01T08:14:16-05:00"
+    },
+    "facebook_reel": {
+      "id": "1864151217967039",
+      "url": "https://www.facebook.com/reel/1864151217967039",
+      "fecha": "2026-12-01T08:14:23-05:00"
+    },
+    "instagram_reel": {
+      "id": "17948468970365395",
+      "url": "https://www.instagram.com/reel/DgaD_UzuzSL/",
+      "fecha": "2026-12-01T08:14:58-05:00"
+    }
+  }
 }

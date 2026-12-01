@@ -27,9 +27,40 @@
   "fuentes": [
     "https://support.microsoft.com/es-es/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-20T19:00-05:00",
   "creado": "2026-11-19T17:26:44-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236030256290861",
+      "url": "https://www.facebook.com/287001047834288_122236030256290861",
+      "fecha": "2026-12-01T08:04:31-05:00"
+    },
+    "instagram": {
+      "id": "17954396208055965",
+      "url": "https://www.instagram.com/p/DgaC5uNDTrd/",
+      "fecha": "2026-12-01T08:05:09-05:00"
+    },
+    "facebook_historia": {
+      "id": "1611718304041067",
+      "url": null,
+      "fecha": "2026-12-01T08:05:14-05:00"
+    },
+    "instagram_historia": {
+      "id": "18132398236851558",
+      "url": null,
+      "fecha": "2026-12-01T08:05:28-05:00"
+    },
+    "facebook_reel": {
+      "id": "4735251870085462",
+      "url": "https://www.facebook.com/reel/4735251870085462",
+      "fecha": "2026-12-01T08:05:37-05:00"
+    },
+    "instagram_reel": {
+      "id": "18048540176830732",
+      "url": "https://www.instagram.com/reel/DgaC_c9T4Fk/",
+      "fecha": "2026-12-01T08:06:15-05:00"
+    }
+  }
 }

@@ -27,9 +27,40 @@
   "fuentes": [
     "https://support.microsoft.com/en-US/Windows/Deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-25T19:00-05:00",
   "creado": "2026-11-19T18:18:31-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236042400290861",
+      "url": "https://www.facebook.com/287001047834288_122236042400290861",
+      "fecha": "2026-12-01T08:25:03-05:00"
+    },
+    "instagram": {
+      "id": "18120588413519539",
+      "url": "https://www.instagram.com/p/DgaFQGdDb1d/",
+      "fecha": "2026-12-01T08:25:35-05:00"
+    },
+    "facebook_historia": {
+      "id": "1709376734183089",
+      "url": null,
+      "fecha": "2026-12-01T08:25:41-05:00"
+    },
+    "instagram_historia": {
+      "id": "17891622015625375",
+      "url": null,
+      "fecha": "2026-12-01T08:25:55-05:00"
+    },
+    "facebook_reel": {
+      "id": "1449339964032576",
+      "url": "https://www.facebook.com/reel/1449339964032576",
+      "fecha": "2026-12-01T08:26:04-05:00"
+    },
+    "instagram_reel": {
+      "id": "18030270563704866",
+      "url": "https://www.instagram.com/reel/DgaFVOiCc_A/",
+      "fecha": "2026-12-01T08:26:44-05:00"
+    }
+  }
 }

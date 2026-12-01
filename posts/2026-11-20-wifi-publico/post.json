@@ -28,9 +28,40 @@
     "https://www.ftc.gov/news-events/news/press-releases/2011/02/ftc-offers-tips-wise-use-wi-fi-networks",
     "https://consumer.ftc.gov/node/298664"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-24T06:00-05:00",
   "creado": "2026-11-20T07:29:24-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236038998290861",
+      "url": "https://www.facebook.com/287001047834288_122236038998290861",
+      "fecha": "2026-12-01T08:19:18-05:00"
+    },
+    "instagram": {
+      "id": "17986840784902608",
+      "url": "https://www.instagram.com/p/DgaEl1fmnoS/",
+      "fecha": "2026-12-01T08:19:48-05:00"
+    },
+    "facebook_historia": {
+      "id": "1722561229483497",
+      "url": null,
+      "fecha": "2026-12-01T08:19:53-05:00"
+    },
+    "instagram_historia": {
+      "id": "18096571466692524",
+      "url": null,
+      "fecha": "2026-12-01T08:20:00-05:00"
+    },
+    "facebook_reel": {
+      "id": "1650636696469248",
+      "url": "https://www.facebook.com/reel/1650636696469248",
+      "fecha": "2026-12-01T08:20:07-05:00"
+    },
+    "instagram_reel": {
+      "id": "18133419490868015",
+      "url": "https://www.instagram.com/reel/DgaEpyjiQ5c/",
+      "fecha": "2026-12-01T08:20:42-05:00"
+    }
+  }
 }

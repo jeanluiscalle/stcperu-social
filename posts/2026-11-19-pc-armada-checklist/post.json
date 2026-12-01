@@ -28,9 +28,40 @@
     "https://www.microcenter.com/site/mc-news/article/building-your-first-pc.aspx",
     "https://www.cgdirector.com/how-to-build-a-pc/"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-21T10:00-05:00",
   "creado": "2026-11-19T17:28:34-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236032500290861",
+      "url": "https://www.facebook.com/287001047834288_122236032500290861",
+      "fecha": "2026-12-01T08:08:35-05:00"
+    },
+    "instagram": {
+      "id": "17938410588419276",
+      "url": "https://www.instagram.com/p/DgaDW8hm0e-/",
+      "fecha": "2026-12-01T08:09:08-05:00"
+    },
+    "facebook_historia": {
+      "id": "1150185061271132",
+      "url": null,
+      "fecha": "2026-12-01T08:09:13-05:00"
+    },
+    "instagram_historia": {
+      "id": "18401912665202156",
+      "url": null,
+      "fecha": "2026-12-01T08:09:23-05:00"
+    },
+    "facebook_reel": {
+      "id": "2702764350143621",
+      "url": "https://www.facebook.com/reel/2702764350143621",
+      "fecha": "2026-12-01T08:09:31-05:00"
+    },
+    "instagram_reel": {
+      "id": "17970290520237969",
+      "url": "https://www.instagram.com/reel/DgaDd4ESsBm/",
+      "fecha": "2026-12-01T08:10:24-05:00"
+    }
+  }
 }

@@ -32,5 +32,31 @@
   "programado": "2026-11-27T19:00-05:00",
   "creado": "2026-11-19T18:20:09-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236046162290861",
+      "url": "https://www.facebook.com/287001047834288_122236046162290861",
+      "fecha": "2026-12-01T08:31:20-05:00"
+    },
+    "instagram": {
+      "id": "17956455954298625",
+      "url": "https://www.instagram.com/p/DgaF98vDXAP/",
+      "fecha": "2026-12-01T08:31:56-05:00"
+    },
+    "facebook_historia": {
+      "id": "1592373975980980",
+      "url": null,
+      "fecha": "2026-12-01T08:32:01-05:00"
+    },
+    "instagram_historia": {
+      "id": "18491786254115713",
+      "url": null,
+      "fecha": "2026-12-01T08:32:19-05:00"
+    },
+    "facebook_reel": {
+      "id": "1181342131213428",
+      "url": "https://www.facebook.com/reel/1181342131213428",
+      "fecha": "2026-12-01T08:32:26-05:00"
+    }
+  }
 }

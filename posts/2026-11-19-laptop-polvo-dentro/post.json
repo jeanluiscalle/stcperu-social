@@ -27,9 +27,40 @@
   "fuentes": [
     "https://www.hp.com/us-en/shop/tech-takes/how-to-fix-overheating-issues-in-hp-laptops"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-23T19:00-05:00",
   "creado": "2026-11-19T17:29:42-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236037936290861",
+      "url": "https://www.facebook.com/287001047834288_122236037936290861",
+      "fecha": "2026-12-01T08:17:22-05:00"
+    },
+    "instagram": {
+      "id": "18002244212822614",
+      "url": "https://www.instagram.com/p/DgaEYAXjnbi/",
+      "fecha": "2026-12-01T08:18:03-05:00"
+    },
+    "facebook_historia": {
+      "id": "1705292641302776",
+      "url": null,
+      "fecha": "2026-12-01T08:18:08-05:00"
+    },
+    "instagram_historia": {
+      "id": "18116813272868986",
+      "url": null,
+      "fecha": "2026-12-01T08:18:25-05:00"
+    },
+    "facebook_reel": {
+      "id": "1164730892948255",
+      "url": "https://www.facebook.com/reel/1164730892948255",
+      "fecha": "2026-12-01T08:18:33-05:00"
+    },
+    "instagram_reel": {
+      "id": "18251369548311089",
+      "url": "https://www.instagram.com/reel/DgaEeEfBzCQ/",
+      "fecha": "2026-12-01T08:19:09-05:00"
+    }
+  }
 }

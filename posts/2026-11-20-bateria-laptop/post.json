@@ -28,9 +28,40 @@
     "https://www.hp.com/us-en/tech-takes/laptops/glossary/battery.html",
     "https://hp.com/au-en/shop/tech-takes/post/hp-laptop-battery-life-tips"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-22T06:00-05:00",
   "creado": "2026-11-20T07:27:42-05:00",
   "prueba": false,
-  "publicado": {}
+  "publicado": {
+    "facebook": {
+      "id": "287001047834288_122236033976290861",
+      "url": "https://www.facebook.com/287001047834288_122236033976290861",
+      "fecha": "2026-12-01T08:11:39-05:00"
+    },
+    "instagram": {
+      "id": "18140619439648819",
+      "url": "https://www.instagram.com/p/DgaDuMPjiLH/",
+      "fecha": "2026-12-01T08:12:19-05:00"
+    },
+    "facebook_historia": {
+      "id": "1863598804987498",
+      "url": null,
+      "fecha": "2026-12-01T08:12:25-05:00"
+    },
+    "instagram_historia": {
+      "id": "18020380781747726",
+      "url": null,
+      "fecha": "2026-12-01T08:12:40-05:00"
+    },
+    "facebook_reel": {
+      "id": "1679725443814309",
+      "url": "https://www.facebook.com/reel/1679725443814309",
+      "fecha": "2026-12-01T08:12:48-05:00"
+    },
+    "instagram_reel": {
+      "id": "18081081752453649",
+      "url": "https://www.instagram.com/reel/DgaDzz3SRGi/",
+      "fecha": "2026-12-01T08:13:21-05:00"
+    }
+  }
 }

@@ -28,7 +28,7 @@
     "https://www.lenovo.com/pe/es/glosario/laptop-no-enciende/",
     "https://larepublica.pe/tecnologia/2020/11/24/como-proteger-tu-informacion-en-caso-lleves-tu-computadora-a-reparar"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-29T10:00-05:00",
   "creado": "2026-11-19T18:21:56-05:00",
   "prueba": false,
@@ -42,6 +42,26 @@
       "id": "1468962561396512",
       "url": "https://www.facebook.com/reel/1468962561396512",
       "fecha": "2026-12-01T08:34:03-05:00"
+    },
+    "instagram": {
+      "id": "18143749456539408",
+      "url": "https://www.instagram.com/p/DgatVzSjDe2/",
+      "fecha": "2026-12-01T14:15:54-05:00"
+    },
+    "facebook_historia": {
+      "id": "1750294646659913",
+      "url": null,
+      "fecha": "2026-12-01T14:16:00-05:00"
+    },
+    "instagram_historia": {
+      "id": "18115232882227892",
+      "url": null,
+      "fecha": "2026-12-01T14:16:08-05:00"
+    },
+    "instagram_reel": {
+      "id": "18123410038953339",
+      "url": "https://www.instagram.com/reel/DgatZ5cPiJd/",
+      "fecha": "2026-12-01T14:16:47-05:00"
     }
   }
 }

@@ -28,7 +28,7 @@
     "https://cpe.sunat.gob.pe/informacion_general/obligados_cpe",
     "https://www.gob.pe/institucion/sunat/noticias/1398485-contribuyentes-seran-designados-como-emisores-electronicos-desde-que-se-inscriban-en-el-ruc"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-30T19:00-05:00",
   "creado": "2026-11-19T18:22:44-05:00",
   "prueba": false,
@@ -42,6 +42,26 @@
       "id": "1877620033374611",
       "url": "https://www.facebook.com/reel/1877620033374611",
       "fecha": "2026-12-01T08:35:01-05:00"
+    },
+    "instagram": {
+      "id": "18136052110865094",
+      "url": "https://www.instagram.com/p/DgatkeyjlxU/",
+      "fecha": "2026-12-01T14:17:53-05:00"
+    },
+    "facebook_historia": {
+      "id": "1131863689618489",
+      "url": null,
+      "fecha": "2026-12-01T14:17:58-05:00"
+    },
+    "instagram_historia": {
+      "id": "18024280799728787",
+      "url": null,
+      "fecha": "2026-12-01T14:18:06-05:00"
+    },
+    "instagram_reel": {
+      "id": "18187946749437420",
+      "url": "https://www.instagram.com/reel/DgatoZghPGL/",
+      "fecha": "2026-12-01T14:18:49-05:00"
     }
   }
 }

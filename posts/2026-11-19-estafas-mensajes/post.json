@@ -28,7 +28,7 @@
     "https://www.cisa.gov/secure-our-world/recognize-and-report-phishing",
     "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf"
   ],
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-27T19:00-05:00",
   "creado": "2026-11-19T18:20:09-05:00",
   "prueba": false,
@@ -57,6 +57,11 @@
       "id": "1181342131213428",
       "url": "https://www.facebook.com/reel/1181342131213428",
       "fecha": "2026-12-01T08:32:26-05:00"
+    },
+    "instagram_reel": {
+      "id": "18114121649625114",
+      "url": "https://www.instagram.com/reel/DgatEkohEkg/",
+      "fecha": "2026-12-01T14:13:56-05:00"
     }
   }
 }

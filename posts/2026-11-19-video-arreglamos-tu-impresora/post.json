@@ -15,7 +15,7 @@
   },
   "origen": "TikTok 7704002228385828148",
   "alcance": "local",
-  "estado": "aprobado",
+  "estado": "publicado",
   "programado": "2026-11-29T12:30-05:00",
   "creado": "2026-11-19T18:58:39-05:00",
   "prueba": false,
@@ -24,6 +24,11 @@
       "id": "2579840205845691",
       "url": "https://www.facebook.com/reel/2579840205845691",
       "fecha": "2026-12-01T08:34:11-05:00"
+    },
+    "instagram_reel": {
+      "id": "17992092656876349",
+      "url": "https://www.instagram.com/reel/DgateL5C5Ri/",
+      "fecha": "2026-12-01T14:17:23-05:00"
     }
   }
 }

@@ -651,10 +651,41 @@
     ],
     "historia": "posts/2026-11-19-contrasenas-seguras/historia.jpg",
     "reel": "posts/2026-11-19-contrasenas-seguras/reel.mp4",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-12-01T19:00-05:00",
     "creado": "2026-11-19T18:23:34-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook": {
+        "id": "287001047834288_122236099640290861",
+        "url": "https://www.facebook.com/287001047834288_122236099640290861",
+        "fecha": "2026-12-01T20:42:17-05:00"
+      },
+      "instagram": {
+        "id": "18127342564935065",
+        "url": "https://www.instagram.com/p/DgbZnqvm2Pi/",
+        "fecha": "2026-12-01T20:42:53-05:00"
+      },
+      "facebook_historia": {
+        "id": "1720927949547230",
+        "url": null,
+        "fecha": "2026-12-01T20:42:57-05:00"
+      },
+      "instagram_historia": {
+        "id": "18116649917147695",
+        "url": null,
+        "fecha": "2026-12-01T20:43:09-05:00"
+      },
+      "facebook_reel": {
+        "id": "1002889909557923",
+        "url": "https://www.facebook.com/reel/1002889909557923",
+        "fecha": "2026-12-01T20:43:15-05:00"
+      },
+      "instagram_reel": {
+        "id": "18135519874831809",
+        "url": "https://www.instagram.com/reel/DgbZsYShOED/",
+        "fecha": "2026-12-01T20:43:50-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-video-nueva-o-repotencio",

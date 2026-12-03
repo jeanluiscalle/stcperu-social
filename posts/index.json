@@ -860,10 +860,21 @@
     "historia": null,
     "reel": "posts/2026-11-19-video-practicantes-cancion-favorita/reel.mp4",
     "portada": "posts/2026-11-19-video-practicantes-cancion-favorita/portada.jpg",
-    "estado": "aprobado",
+    "estado": "publicado",
     "programado": "2026-12-03T12:30-05:00",
     "creado": "2026-11-19T18:59:11-05:00",
-    "publicado": {}
+    "publicado": {
+      "facebook_reel": {
+        "id": "1091473453948164",
+        "url": "https://www.facebook.com/reel/1091473453948164",
+        "fecha": "2026-12-03T14:18:06-05:00"
+      },
+      "instagram_reel": {
+        "id": "18146837791716140",
+        "url": "https://www.instagram.com/reel/Dgf3NQ7BFuw/",
+        "fecha": "2026-12-03T14:18:42-05:00"
+      }
+    }
   },
   {
     "id": "2026-11-19-video-disco-1tb-alexa",
